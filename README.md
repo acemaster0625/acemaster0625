@@ -1,16 +1,34 @@
 ## Hi there 👋
 
-<!--
-**acemaster0625/acemaster0625** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Senior Full-Stack & AI Engineer
 
-Here are some ideas to get you started:
+I'm a passionate software engineer focused on building 
+scalable, intelligent, and reliable software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving complex technical challenges, designing
+robust architectures, and turning innovative ideas into
+real-world products.
+
+### 🚀 Technical Expertise
+
+- Frontend: React, Next.js, TypeScript
+- Backend: Python, Node.js, FastAPI
+- Artificial Intelligence: LLMs, RAG, AI Agents
+- Cloud: AWS, Azure
+- DevOps: Docker, Kubernetes, CI/CD
+- Databases: PostgreSQL, MongoDB, Redis
+
+### 🌱 Current Interests
+
+- Generative AI and intelligent automation
+- Scalable software architecture
+- Open-source development
+- Distributed systems
+
+### 🤝 Let's Connect
+
+Open to remote software engineering opportunities,
+technical collaboration, and innovative projects.
+
+Technology is not just about writing code.
+It's about solving meaningful problems.
